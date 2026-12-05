@@ -1,7 +1,7 @@
 date_posted,team,title,discipline,stage,sport,url,comp_floor,comp_ceiling
 2026-12-04,University of Minnesota,Director of Roster Evaluation,Analytics,Early-Career,Multisport,https://www.linkedin.com/jobs/view/4496155490/,65000,75000
 2026-12-03,Kansas City Current,Lead Performance Scientist,Performance,Mid-Career,Soccer,https://www.linkedin.com/jobs/view/4495425788/
-2026-12-03,Atalanta,Football Data Scientist,Analytics,Early-Career,Soccer,https://tally.so/r/kb6dOe,38000,54000
+2026-12-03,Atalanta,Data Scientist,Analytics,Early-Career,Soccer,https://tally.so/r/kb6dOe,38000,54000
 2026-12-02,Chicago White Sox,Quantitative Analyst,Analytics,Early-Career,Baseball,https://recruiting2.ultipro.com/CHI1000CWS/JobBoard/8e2339b4-b699-46e9-8b91-e3e826e53794/OpportunityDetail?opportunityId=fc0931e9-72b3-495b-a339-49f4cb1e8f2c,60000,80000
 2026-12-02,Chicago White Sox,Research & Development Intern,Analytics,Internship,Baseball,https://recruiting2.ultipro.com/CHI1000CWS/JobBoard/8e2339b4-b699-46e9-8b91-e3e826e53794/OpportunityDetail?opportunityId=81777697-9371-4756-80b2-15e563ce785f,36000,36000
 2026-12-02,Chicago White Sox,Biomechanics Data Engineer,Engineering,Early-Career,Baseball,https://recruiting2.ultipro.com/CHI1000CWS/JobBoard/8e2339b4-b699-46e9-8b91-e3e826e53794/OpportunityDetail?opportunityId=fc0931e9-72b3-495b-a339-49f4cb1e8f2c,70000,110000
@@ -31,7 +31,7 @@ date_posted,team,title,discipline,stage,sport,url,comp_floor,comp_ceiling
 2026-11-20,Portland Timbers,Performance Scientist,Performance,Early-Career,Soccer,https://www.linkedin.com/jobs/view/4491679767/
 2026-11-20,Blackburn Rovers,Recruitment Data Scientist,Analytics,Early-Career,Soccer,https://irecruit.efl.com/vacancies/3509/recruitment-data-scientist.html
 2026-11-19,Manchester City,Academy Data Scientist,Analytics,Early-Career,Soccer,https://www.linkedin.com/jobs/view/4492430194/
-2026-11-19,Manchester City,Academy Football Data Analyst,Analytics,Early-Career,Soccer,https://www.linkedin.com/jobs/view/4492431159/
+2026-11-19,Manchester City,Academy Data Analyst,Analytics,Early-Career,Soccer,https://www.linkedin.com/jobs/view/4492431159/
 2026-11-19,Detroit Tigers,Baseball Operations Analyst,Analytics,Early-Career,Baseball,https://www.linkedin.com/jobs/view/4492196763/
 2026-11-18,Philadelphia Phillies,Lead On-Field Strategy Quantitative Analyst,Analytics,Mid-Career,Baseball,https://www.linkedin.com/jobs/view/4491759437/
 2026-11-17,Boston Red Sox,Sr Developer,Engineering,Mid-Career,Baseball,https://www.linkedin.com/jobs/view/4491548441/,110000,130000
@@ -325,7 +325,7 @@ date_posted,team,title,discipline,stage,sport,url,comp_floor,comp_ceiling
 2026-05-04,Los Angeles Lakers,Data Scientist,Analytics,Early-Career,Basketball,https://www.linkedin.com/jobs/view/4410249834/,150000,160000
 2026-05-04,San Antonio Spurs,Applied Sports Biomechanist,Performance,Early-Career,Basketball,https://www.linkedin.com/jobs/view/4410203029/
 2026-05-01,San Francisco Giants,Research & Development Intern,Analytics,Internship,Baseball,https://www.linkedin.com/jobs/view/4407536751/,50000,60000
-2026-05-01,Manchester United,Sr Football Data Analyst,Analytics,Mid-Career,Soccer,https://www.linkedin.com/jobs/view/4407206330/
+2026-05-01,Manchester United,Sr Data Analyst,Analytics,Mid-Career,Soccer,https://www.linkedin.com/jobs/view/4407206330/
 2026-05-01,Tampa Bay Lightning,Data Scientist Assistant,Analytics,Part-Time,Hockey,https://www.teamworkonline.com/hockey-jobs/tampanhl/tampa-bay-lightning-jobs/data-scientist-assistant-2169287,30000,30000
 2026-05-01,Sheffield United,Academy Data Analyst,Performance,Early-Career,Soccer,https://www.sufc.co.uk/club/vacancies/academy-data-analyst-ac0526-pada
 2026-04-30,Philadelphia Eagles,Quantitative Analyst,Analytics,Early-Career,Football,https://www.linkedin.com/jobs/view/4409066764/
@@ -335,7 +335,7 @@ date_posted,team,title,discipline,stage,sport,url,comp_floor,comp_ceiling
 2026-04-28,San Antonio Spurs,Sports Scientist,Performance,Early-Career,Basketball,https://www.linkedin.com/jobs/view/4408067061/
 2026-04-27,Carolina Hurricanes,Business Strategy & Data Analyst,Business,Early-Career,Hockey,https://www.linkedin.com/jobs/view/4407483730/
 2026-04-24,Leeds United,Sr Statistical Analyst,Analytics,Mid-Career,Soccer,https://www.linkedin.com/jobs/view/4406606404/
-2026-04-24,Manchester United,Football Data Engineer,Engineering,Early-Career,Soccer,https://www.linkedin.com/jobs/view/4406674079/
+2026-04-24,Manchester United,Data Engineer,Engineering,Early-Career,Soccer,https://www.linkedin.com/jobs/view/4406674079/
 2026-04-24,Charlotte Hornets,Sr Business Analyst,Business,Mid-Career,Basketball,https://www.linkedin.com/jobs/view/4403258972/
 2026-04-23,US Soccer Federation,Performance Innovation Specialist,Performance,Early-Career,Soccer,https://recruiting.paylocity.com/Recruiting/Jobs/Details/4112265/
 2026-04-23,University of Oregon,Sports Science Coordinator,Performance,Early-Career,Multisport,https://www.linkedin.com/jobs/view/4404700264/
@@ -433,7 +433,7 @@ date_posted,team,title,discipline,stage,sport,url,comp_floor,comp_ceiling
 2026-02-13,Indiana Pacers,Sustainability & Data Summer Intern,Business,Internship,Basketball,https://www.linkedin.com/jobs/view/4372793188/
 2026-02-13,Indiana Pacers,Data Analytics Summer Intern,Business,Internship,Basketball,https://www.linkedin.com/jobs/view/4372796150/
 2026-02-12,Major League Soccer,Sr Data Scientist,Business,Mid-Career,Soccer,https://www.linkedin.com/jobs/view/4371535520/,130000,150000
-2026-02-11,AZ Alkmaar,Football Data Scientist,Analytics,Early-Career,Soccer,https://www.werkenbijaz.nl/vacaturebeschrijving/data-scientist-football
+2026-02-11,AZ Alkmaar,Data Scientist,Analytics,Early-Career,Soccer,https://www.werkenbijaz.nl/vacaturebeschrijving/data-scientist-football
 2026-02-11,Pittsburgh Penguins,Business Intelligence Analyst Fellow,Business,Internship,Hockey,https://www.linkedin.com/jobs/view/4363126324/
 2026-02-10,Washington Commanders,Data Analyst Intern,Analytics,Internship,Football,https://www.linkedin.com/jobs/view/4361889955/
 2026-02-10,Florida Panthers,Quantitative Data Analyst,Business,Early-Career,Hockey,https://job-boards.greenhouse.io/thefloridapanthers/jobs/4653116006
@@ -475,8 +475,8 @@ date_posted,team,title,discipline,stage,sport,url,comp_floor,comp_ceiling
 2026-01-20,Sheffield United,Data Scientist,Business,Early-Career,Soccer,https://www.linkedin.com/jobs/view/4364399311/,55000,55000
 2026-01-16,University of Pittsburgh,Director of Sports Science,Performance,Senior,Multisport,https://www.linkedin.com/jobs/view/4363572175/
 2026-01-16,Charlotte FC,Performance Science Fellow,Performance,Internship,Soccer,https://www.teamworkonline.com/multiple-properties/tepper-sports-entertainment-jobs/mls-charlotte-jobs/performance-science-fellow-2152299
-2026-01-14,Manchester United,Sr Football Data Scientist,Analytics,Mid-Career,Soccer,https://www.linkedin.com/jobs/view/4352964870/
-2026-01-14,Manchester United,Sr Football Data Engineer,Engineering,Mid-Career,Soccer,https://www.linkedin.com/jobs/view/4353064672/
+2026-01-14,Manchester United,Sr Data Scientist,Analytics,Mid-Career,Soccer,https://www.linkedin.com/jobs/view/4352964870/
+2026-01-14,Manchester United,Sr Data Engineer,Engineering,Mid-Career,Soccer,https://www.linkedin.com/jobs/view/4353064672/
 2026-01-14,Manchester United,Sr Software Engineer,Engineering,Mid-Career,Soccer,https://www.linkedin.com/jobs/view/4353054867/
 2026-01-14,Racing Louisville,Applied Sports Scientist,Performance,Early-Career,Soccer,https://www.linkedin.com/jobs/view/4352976339/
 2026-01-13,Arizona Cardinals,Analytics Training Camp Assistant,Analytics,Internship,Football,https://www.linkedin.com/jobs/view/4357683335/
@@ -590,7 +590,7 @@ date_posted,team,title,discipline,stage,sport,url,comp_floor,comp_ceiling
 2025-11-05,Miami Marlins,Amateur Forecasting/Player Evaluation Assistant,Analytics,Entry-Level,Baseball,https://www.linkedin.com/jobs/view/4334139101/
 2025-10-31,Pittsburgh Pirates,Sr Baseball Strategy Analyst,Analytics,Mid-Career,Baseball,https://pirates.rec.pro.ukg.net/PIT1500PITA/JobBoard/1571bce9-cb30-4961-98da-07b26506146a/OpportunityDetail?opportunityId=b3a0907c-d10a-456c-b755-75f0f5946814
 2025-10-31,Pittsburgh Pirates,Baseball Strategy Analyst,Analytics,Early-Career,Baseball,https://pirates.rec.pro.ukg.net/PIT1500PITA/JobBoard/1571bce9-cb30-4961-98da-07b26506146a/OpportunityDetail?opportunityId=b3a0907c-d10a-456c-b755-75f0f5946814
-2025-10-30,Club Brugge,Football Data Scientist,Analytics,Early-Career,Soccer,https://www.linkedin.com/jobs/view/4333017673/
+2025-10-30,Club Brugge,Data Scientist,Analytics,Early-Career,Soccer,https://www.linkedin.com/jobs/view/4333017673/
 2025-10-30,Philadelphia Phillies,Sr Data Engineer,Engineering,Mid-Career,Baseball,https://www.linkedin.com/jobs/view/4332982610/
 2025-10-28,Chicago White Sox,Sr Quantitative Analyst,Analytics,Mid-Career,Baseball,https://www.linkedin.com/jobs/view/4319274362/,90000,100000
 2025-10-28,Tampa Bay Lightning,Software Developer,Engineering,Early-Career,Hockey,https://www.teamworkonline.com/hockey-jobs/tampanhl/tampa-bay-lightning-jobs/software-developer-2139245
@@ -737,8 +737,8 @@ date_posted,team,title,discipline,stage,sport,url,comp_floor,comp_ceiling
 2025-08-07,Teamworks,Product Scientist,Analytics,Early-Career,Soccer,https://www.linkedin.com/jobs/view/4281911509/,92000,124000
 2025-08-05,University of Tennessee,Assistant Professor of Sport Analytics,Analytics,Academic,Multisport,https://www.linkedin.com/jobs/view/4298930766/
 2025-08-04,Sacramento Kings,Basketball Software Engineer,Engineering,Early-Career,Basketball,https://www.linkedin.com/jobs/view/4277742884/,70000,80000
-2025-07-31,Manchester United,Sr Football Data Analyst,Analytics,Mid-Career,Soccer,https://www.linkedin.com/jobs/view/4274211315/
-2025-07-31,Manchester United,Football Data Operations Manager,Engineering,Mid-Career,Soccer,https://www.linkedin.com/jobs/view/4274207950/
+2025-07-31,Manchester United,Sr Data Analyst,Analytics,Mid-Career,Soccer,https://www.linkedin.com/jobs/view/4274211315/
+2025-07-31,Manchester United,Data Operations Manager,Engineering,Mid-Career,Soccer,https://www.linkedin.com/jobs/view/4274207950/
 2025-07-31,Chelsea,Head of Business Data,Business,Mid-Career,Soccer,https://www.linkedin.com/jobs/view/4273863282/
 2025-07-31,Tampa Bay Lightning,Machine Learning Engineer,Engineering,Early-Career,Hockey,https://www.teamworkonline.com/hockey-jobs/tampanhl/tampa-bay-lightning-jobs/machine-learning-engineer-2129565
 2025-07-31,Tampa Bay Lightning,Software Developer,Engineering,Early-Career,Hockey,https://www.teamworkonline.com/hockey-jobs/tampanhl/tampa-bay-lightning-jobs/software-developer-2129566
@@ -795,7 +795,7 @@ date_posted,team,title,discipline,stage,sport,url,comp_floor,comp_ceiling
 2025-06-24,Nashville SC,Data Engineer,Business,Early-Career,Soccer,https://www.linkedin.com/jobs/view/4255955376/
 2025-06-20,US Soccer Federation,Performance Data Analyst,Performance,Early-Career,Soccer,https://www.linkedin.com/jobs/view/4253496163/
 2025-06-20,Southampton,Data Engineer,Engineering,Early-Career,Soccer,https://www.linkedin.com/jobs/view/4252152481/
-2025-06-18,Paris Saint-Germain,Football Data Scientist,Analytics,Early-Career,Soccer,https://parissaintgermain.wd3.myworkdayjobs.com/fr-FR/rejoigneznous/job/FOOTBALL-DATA-SCIENTIST---F-H_012581
+2025-06-18,Paris Saint-Germain,Data Scientist,Analytics,Early-Career,Soccer,https://parissaintgermain.wd3.myworkdayjobs.com/fr-FR/rejoigneznous/job/FOOTBALL-DATA-SCIENTIST---F-H_012581
 2025-06-18,Leeds United,Sr Full-Stack Developer,Engineering,Mid-Career,Soccer,https://www.linkedin.com/posts/rob-j-walters_were-hiring-senior-full-stack-developer-activity-7341075203298361347-mI00
 2025-06-18,Tennessee Titans,Director of Strategy & Analytics,Business,Senior,Football,https://www.linkedin.com/jobs/view/4252323808/
 2025-06-18,National Football League,Next Gen Stats Research Analyst,Analytics,Internship,Football,https://www.linkedin.com/jobs/view/4250748865/,62000,66000
@@ -858,12 +858,12 @@ date_posted,team,title,discipline,stage,sport,url,comp_floor,comp_ceiling
 2025-05-14,New York Jets,Sports Science Fellow,Performance,Internship,Football,https://www.teamworkonline.com/football-jobs/footballjobs/new-york-jets/sports-science-fellow-2121563
 2025-05-13,Portland Trail Blazers,Full-Stack Developer,Engineering,Early-Career,Basketball,https://www.linkedin.com/jobs/view/4228913797/
 2025-05-13,Major League Soccer,Sr Business Insights & Analytics Manager,Business,Early-Career,Soccer,https://www.linkedin.com/jobs/view/4268416253/,110000,135000
-2025-05-12,Club Brugge,Football Data Scientist,Analytics,Early-Career,Soccer,https://www.linkedin.com/jobs/view/4228430550/
+2025-05-12,Club Brugge,Data Scientist,Analytics,Early-Career,Soccer,https://www.linkedin.com/jobs/view/4228430550/
 2025-05-10,Golden State Warriors,Data Scientist,Analytics,Early-Career,Basketball,https://www.linkedin.com/jobs/view/4227416235/,130000,140000
 2025-05-09,Cincinnati Reds,Data Engineering Intern,Engineering,Internship,Baseball,https://www.linkedin.com/jobs/view/4226658024/
 2025-05-09,IMG Academy,Performance Scientist,Performance,Early-Career,Multisport,https://www.linkedin.com/jobs/view/4225990055/
 2025-05-09,IMG Academy,Performance Science Analyst,Performance,Early-Career,Multisport,https://www.linkedin.com/jobs/view/4225985662/
-2025-05-08,Club Brugge,Football Data Engineer,Engineering,Early-Career,Soccer,https://www.linkedin.com/jobs/view/4226125116/
+2025-05-08,Club Brugge,Data Engineer,Engineering,Early-Career,Soccer,https://www.linkedin.com/jobs/view/4226125116/
 2025-05-07,Seattle Sounders,Data Analyst,Analytics,Part-Time,Soccer,https://www.linkedin.com/jobs/view/4226374169/,41500,41500
 2025-05-07,Milwaukee Brewers,UI/UX Associate,Engineering,Entry-Level,Baseball,https://www.teamworkonline.com/baseball-jobs/milwaukeebaseball/milwaukee-brewers/associate-baseball-systems-user-interface-experience-ui-ux-2120874
 2025-05-07,Dallas Mavericks,Software Engineer Intern,Engineering,Internship,Basketball,https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c68eee9454018ef2f81a7d05a4&id=8a78839e96888cec0196abb178315c8f
@@ -902,7 +902,7 @@ date_posted,team,title,discipline,stage,sport,url,comp_floor,comp_ceiling
 2025-04-03,Miami Marlins,Baseball Analyst,Analytics,Early-Career,Baseball,https://www.linkedin.com/jobs/view/4196475393/
 2025-04-03,US Olympic & Paralympic Committee,Associate Sport Technology & Data Analyst,Analytics,Entry-Level,Multisport,https://www.linkedin.com/jobs/view/4198157498/
 2025-04-01,Chelsea,Jr Data Engineer,Business,Entry-Level,Soccer,https://www.linkedin.com/jobs/view/4196537586/
-2025-03-07,National Football League,Optical Data SCientist,Analytics,Mid-Career,Football,https://x.com/StatsbyLopez/status/1905347295123775863
+2025-03-07,National Football League,Optical Data Scientist,Analytics,Mid-Career,Football,https://x.com/StatsbyLopez/status/1905347295123775863
 2025-03-27,Jacksonville Jaguars,Data Engineering Intern,Engineering,Internship,Football,https://www.linkedin.com/jobs/view/4192779342/
 2025-03-26,Charlotte FC,Performance Scientist,Performance,Early-Career,Soccer,https://jobs.dayforcehcm.com/en-US/cp87/CharlotteFCClientCareersSite//jobs/4164
 2025-03-25,Jacksonville Jaguars,Director of Business Analytics,Business,Senior,Football,https://www.linkedin.com/jobs/view/4192467273/
@@ -966,8 +966,8 @@ date_posted,team,title,discipline,stage,sport,url,comp_floor,comp_ceiling
 2025-02-11,Houston Rockets,Back-End Data Engineer,Business,Early-Career,Basketball,https://www.linkedin.com/jobs/view/4150910058/
 2025-02-11,Houston Rockets,Front-End Engineer,Business,Early-Career,Basketball,https://www.linkedin.com/jobs/view/4150157251/
 2025-02-08,Houston Astros,Business Strategy & Analytics Apprentice,Business,Internship,Baseball,https://www.linkedin.com/jobs/view/4145300711/
-2025-02-07,AZ Alkmaar,Football Data Scientist,Analytics,Early-Career,Soccer,https://www.werkenbijaz.nl/vacaturebeschrijving/football-data-scientist
-2025-02-07,AZ Alkmaar,Football Data Engineer,Engineering,Early-Career,Soccer,https://www.werkenbijaz.nl/vacaturebeschrijving/data-engineer
+2025-02-07,AZ Alkmaar,Data Scientist,Analytics,Early-Career,Soccer,https://www.werkenbijaz.nl/vacaturebeschrijving/football-data-scientist
+2025-02-07,AZ Alkmaar,Data Engineer,Engineering,Early-Career,Soccer,https://www.werkenbijaz.nl/vacaturebeschrijving/data-engineer
 2025-02-04,Pittsburgh Pirates,Data Engineer,Engineering,Early-Career,Baseball,https://pirates.rec.pro.ukg.net/PIT1500PITA/JobBoard/1571bce9-cb30-4961-98da-07b26506146a/OpportunityDetail?opportunityId=bac21026-701a-4d19-b87e-155556d8f8a3
 2025-02-04,Tampa Bay Lightning,Data Scientist Assistant,Analytics,Part-Time,Hockey,https://www.teamworkonline.com/hockey-jobs/tampanhl/tampa-bay-lightning-jobs/part-time-data-scientist-assistant-2109782
 2025-02-03,Houston Astros,Research & Development Apprentice,Analytics,Internship,Baseball,https://www.teamworkonline.com/baseball-jobs/houstonbaseball/houston-astros/research-development-apprentice-2109550
