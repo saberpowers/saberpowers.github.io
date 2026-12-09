@@ -170,12 +170,17 @@ Andrew Kang @ Opta Forum 2024 (London)
 
 ### Beyond the Box Score
 
-[Lightning in a Bottle: How EPV opened a new path in sports analytics](https://doi.org/10.1080/09332480.2026.2725531)\
+[Lightning in a Bottle: How EPV opened a new path in sports analytics](https://doi.org/10.1080/09332480.2026.2725531){target=_blank}\
 Powers S, Yurko R (2026)
 *CHANCE* **39**(3), 57-60
 
-[A conversation between statisticians in sports analytics](https://doi.org/10.1080/09332480.2026.2649114)\
+[A conversation between statisticians in sports analytics](https://doi.org/10.1080/09332480.2026.2649114){target=_blank}\
 Yurko R, Powers S (2026)
 *CHANCE* **39**(1), 61-63
+
+### The Hardball Times
+
+[Toward a probability distribution over batted-ball trajectories](https://tht.fangraphs.com/toward-a-probability-distribution-over-batted-ball-trajectories/){target=_blank}\
+*The Hardball Times* August 19, 2016
 
 <script data-goatcounter="https://saberpowers.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
