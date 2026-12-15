@@ -5,6 +5,10 @@ from: markdown+emoji
 
 ## Active Projects
 
+[The Price of Velocity: A causal analysis of pitcher injury risk](https://arxiv.org/abs/2612.22900){target=_blank} :baseball:\
+w/ Amanda Glazer, Rose Graves and Marina Vannucci
+[{{< iconify simple-icons arxiv >}}](https://arxiv.org/abs/2612.22900){target=_blank}
+
 [Pitch-tracking characteristics and arm injury risk in Major and Minor League Baseball pitchers](https://github.com/saberpowers/mlb-risk-factors-tracking){target=_blank} :baseball:\
 w/ Rose Graves, Marina Vannucci, Jimmy Buffi, Daniel Barrueco, John D'Angelo and Amanda Glazer\
 2026 Saberseminar (Chicago)
