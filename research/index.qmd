@@ -5,11 +5,15 @@ from: markdown+emoji
 
 ## Active Projects
 
-[The developing landscape of sports analytics pedagogy in higher education](https://arxiv.org/abs/2612.45499){target=_blank}\
+[Development of a computational model to evaluate decision making in football](https://doi.org/10.51224/SportRxiv.1259){target=_blank} :soccer:\
+w/ Steffen Barthel, Stefan Altmann, Jan Spielmann, Lou Zhou and David Mann
+[{{< iconify simple-icons arxiv >}}](https://sportrxiv.org/index.php/server/preprint/view/1259/version/1548){target=_blank}
+
+[The developing landscape of sports analytics pedagogy in higher education](https://doi.org/10.48550/arXiv.2612.45499){target=_blank}\
 w/ Amanda Glazer and Ron Yurko
 [{{< iconify simple-icons arxiv >}}](https://arxiv.org/abs/2612.45499){target=_blank}
 
-[The Price of Velocity: A causal analysis of pitcher injury risk](https://arxiv.org/abs/2612.22900){target=_blank} :baseball:\
+[The Price of Velocity: A causal analysis of pitcher injury risk](https://doi.org/10.48550/arXiv.2612.22900){target=_blank} :baseball:\
 w/ Amanda Glazer, Rose Graves and Marina Vannucci
 [{{< iconify simple-icons arxiv >}}](https://arxiv.org/abs/2612.22900){target=_blank}
 
@@ -29,6 +33,7 @@ w/ Sivaramakrishnan Ramani, Jacob Hahn and Andrew Schaefer
 [{{< iconify simple-icons youtube >}}](https://www.youtube.com/watch?v=sVQ-b1lW8nQ&list=PL40KH8fsrt-sX1lSf659bl1u341F76ue3){target=_blank}\
 
 [Bayesian hierarchical change point model for pitcher biomechanics](https://drive.google.com/file/d/1E5oKqioVUGpDhnkIDgwvT-u8RSqYBdSU){target=_blank} :baseball:\
+w/ Rose Graves, Amanda Glazer and Marina Vannucci\
 Rose Graves @ 2026 Carnegie Mellon Sports Analytics Conference (Pittsburgh)
 [{{< iconify simple-icons youtube >}}](https://www.youtube.com/watch?v=zQKTVULesCU&list=PL40KH8fsrt-sX1lSf659bl1u341F76ue3){target=_blank}\
 Rose Graves @ 2026 Joint Statistical Meetings (Boston)
